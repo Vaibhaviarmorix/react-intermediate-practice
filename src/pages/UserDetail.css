@@ -1,0 +1,31 @@
+.user-detail-page {
+  min-height: calc(100vh - 60px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.user-card {
+  background-color: #ffffff;
+  color: #000;
+  padding: 30px 40px;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+.user-card h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+
+.user-card p {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+
+body.dark .user-card {
+  background-color: #f8f8f8;  
+  color: #000;                
+}

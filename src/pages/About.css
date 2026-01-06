@@ -1,0 +1,9 @@
+.page-box {
+  background-color: #ffffff;
+  padding: 30px 40px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  min-width: 100vh;
+  text-align: center;
+  color: #000;
+}

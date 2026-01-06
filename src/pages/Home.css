@@ -1,0 +1,18 @@
+.page {
+  
+  width: 360px;
+  margin: 60px auto;
+  padding: 30px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  text-align: center;
+   background-color: rgb(202, 202, 202);
+}
+
+.page h2 {
+  color: #222;
+}
+
+.page p {
+  color: #555;
+}

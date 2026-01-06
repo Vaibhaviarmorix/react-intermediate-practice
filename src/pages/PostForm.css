@@ -1,0 +1,43 @@
+.form-container {
+  background-color: #8a8989; /* always white */
+  width: 360px;
+  margin: 80px auto;
+  padding: 25px;
+  border: 1px solid #ccc;
+}
+
+.form-container h2 {
+  margin-bottom: 15px;
+  color: #100f0f;
+  
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #999;
+}
+
+textarea {
+  height: 100px;
+}
+
+button {
+  width: 100%;
+  padding: 8px;
+  background-color: #9c9b9b;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #444;
+}
+
+.success {
+  margin-top: 10px;
+  color: rgb(15, 31, 201);
+}
